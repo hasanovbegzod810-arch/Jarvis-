@@ -1,4 +1,3 @@
-name: APK
 on: [push, workflow_dispatch]
 jobs:
   build:
@@ -59,7 +58,7 @@ jobs:
                       Intent i = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
                       i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
                       try { startActivityForResult(i, 1); }
-                      catch (Exception e) { say("Ovoz tanish xizmati topilmadi"); }
+                      catch (Exception e) { say("Ovoz tanish xizmati salom"); }
                   });
                   setContentView(button);
               }
